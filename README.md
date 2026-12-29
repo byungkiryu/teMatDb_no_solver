@@ -2,6 +2,12 @@
 From the **ThermoElectric Physics and Science (TES)** Team at **KERI**, Changwon, Korea.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15518036.svg)](https://doi.org/10.5281/zenodo.15518036)
 
+> **teMatDb v1.1.6b · 2026-12-29**
+>
+> We corrected four metadata values for samples 15, 55 and 115. The thermoelectric
+> property data, Sc-ZT results and selection of 272 samples are unchanged.
+>
+> [Corrected dataset](./teMatDb_publication/teMatDb272_dataset_20261229/) · [ZIP](./teMatDb_publication/teMatDb272_dataset_20261229.zip) · [Corrections](./CHANGELOG.md) · [Original dataset](./teMatDb_publication/teMatDb272_dataset_20250515/)
 
 Although many papers have reported thermoelectric properties, the material space remains highly fragmented,  
 making it difficult to develop a unified understanding of **thermoelectric transport**.
@@ -60,13 +66,13 @@ The public viewer uses a separate metadata table for presentation.
 
 ## Key data directories
 
-### 🔸 teMatDb v1.1.6
+### 🔸 teMatDb v1.1.6 data and v1.1.6b metadata
 
-- Original metadata workbook:  
-  `./_tematdb_v1.1.6_metadata-20250514.xlsx`
+Use the `list` sheet of the [v1.1.6b workbook](./_tematdb_v1.1.6b_metadata-20261229.xlsx)
+for current metadata. The other sheets retain their original values.
 
-- Viewer metadata:  
-  `./_tematdb_v1.1.6_metadata-20250514.csv`
+- [Current viewer CSV](./_tematdb_v1.1.6b_metadata-20261229.csv) (424 samples, 25 columns)
+- [Original workbook](./_tematdb_v1.1.6_metadata-20250514.xlsx) · [Original viewer CSV](./_tematdb_v1.1.6_metadata-20250514.csv)
 
 - Raw Excel (digitized numerical values in columns N–U, with headers and units):  
   `./data_000_tematdb_raw_excel/_tematdb_tep_excel_v1.1.6_{:05d}-{:05d}.xlsx`
@@ -83,8 +89,8 @@ The public viewer uses a separate metadata table for presentation.
 - Human digitization error test:  
   `./data_080_human_digital_error_measure/digitized.xlsx`
 
-- Published teMatDb272:  
-  `./teMatDb_publication/teMatDb272_dataset_20250515/*`
+- [teMatDb272 downloads and version history](./teMatDb_publication/)
+
 ---
 
 
@@ -128,7 +134,7 @@ This is the curated dataset used in the manuscript:
 🌐 Streamlit Viewer: https://tematdb.streamlit.app/  
 🧩 Source code: [GitHub repository](https://github.com/byungkiryu/teMatDb)
 
-### 🔹 Files in `./teMatDb_publication/teMatDb272_dataset_20250515/`:
+### 🔹 Files in each teMatDb272 dataset
 
 | File                          | Description |
 |-------------------------------|-------------|
